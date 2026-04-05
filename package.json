@@ -1,0 +1,15 @@
+{
+  "name": "finance-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Finance data processing and access control backend assignment",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-isolation=none"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}
